@@ -754,10 +754,9 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
         onLogout={onLogout}
       />
 
-      {!onNavigatePublish && (
+      {!onNavigatePublish && publishOpen && (
         <PublishAptView
-          isOpen={publishOpen}
-          onClose={() => setPublishOpen(false)}
+          onBack={() => setPublishOpen(false)}
           user={user}
           onPublish={(apt) => {
             void onCreateApartment(apt);

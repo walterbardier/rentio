@@ -194,7 +194,6 @@ export const FiltersModal: React.FC<FiltersModalProps> = ({
       neighborhood: 'Todos',
       minBedrooms: 0,
       maxPrice: null,
-      minPrice: null,
       guarantees: [],
     };
     setDraft(resetDraft);
