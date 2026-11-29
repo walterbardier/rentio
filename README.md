@@ -49,7 +49,7 @@ The interface reflects Rentio's focus on clarity and effortless browsing through
 
 ## 🚀 Live Demo
 
-👉 https://rentio.vercel.app
+👉 https://rentio-wb.vercel.app
 
 
 ## 📸 Screenshots
