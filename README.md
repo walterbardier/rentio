@@ -65,13 +65,3 @@ The interface reflects Rentio's focus on clarity and effortless browsing through
 ### Interactive Map
 ![Map](./public/screenshots/map-1.png)
 ![Map Desktop](./public/screenshots/map-2.png)
-
-
-## 📦 Installation
-
-```bash
-git clone [https://github.com/walterbardier/rentio.git](https://github.com/walterbardier/rentio.git)
-cd rentio
-npm install
-cp .env.example .env
-npm run dev
