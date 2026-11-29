@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencias y build
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# Variables de entorno y secretos (Supabase, API keys, etc.)
+.env
+.env.*
+!.env.example
+supabase/.temp/
+supabase/.branches/
+
+# Caché y temporales
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+coverage/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
